@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BookManagement.API/BookManagement.API.csproj" />
+  <Project Path="BookManagement.BLL/BookManagement.BLL.csproj" />
+  <Project Path="BookManagement.DAL/BookManagement.DAL.csproj" />
+</Solution>
