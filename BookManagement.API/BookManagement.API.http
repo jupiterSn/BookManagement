@@ -36,3 +36,14 @@ Content-Type: application/json
 
 ### Delete book
 DELETE {{host}}/api/books/1
+
+### Create book with publication year
+POST {{host}}/api/books
+Content-Type: application/json
+
+{
+    "title": "Programming Fundamentals",
+    "author": "John Smith",
+    "quantity": 10,
+    "publicationYear": 2026
+}

@@ -11,5 +11,6 @@ namespace BookManagement.BLL.DTOs
         public string Author { get; set; } = string.Empty;
         public int Quantity { get; set; }
         public bool IsAvailable { get; set; }
+        public int? PublicationYear { get; set; }
     }
 }
