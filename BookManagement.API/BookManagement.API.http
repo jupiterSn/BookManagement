@@ -1,6 +1,38 @@
-@BookManagement.API_HostAddress = http://localhost:5244
+@host = https://localhost:7234
 
-GET {{BookManagement.API_HostAddress}}/weatherforecast/
+### Create a book
+POST {{host}}/api/books
+Content-Type: application/json
+
+{
+    "title": "Database Fundamentals",
+    "author": "John Smith",
+    "quantity": 5
+}
+
+### Get book by ID
+GET {{host}}/api/books/1
 Accept: application/json
 
-###
+### Update book
+PUT {{host}}/api/books/1
+Content-Type: application/json
+
+{
+    "title": "Database Fundamentals",
+    "author": "John Smith",
+    "quantity": 0
+}
+
+### Test negative quantity
+POST {{host}}/api/books
+Content-Type: application/json
+
+{
+    "title": "Invalid Book",
+    "author": "John Smith",
+    "quantity": -5
+}
+
+### Delete book
+DELETE {{host}}/api/books/1
