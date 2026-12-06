@@ -1,3 +1,4 @@
+using BookManagement.BLL.Mappings;
 using BookManagement.DAL.Repositories;
 using Microsoft.EntityFrameworkCore;
 using BookManagement.DAL.Data;
@@ -8,6 +9,10 @@ builder.Services.AddDbContext<AppDbContext>(options =>
             "DefaultConnection")));
 
 builder.Services.AddScoped<IBookRepository, BookRepository>();
+
+builder.Services.AddAutoMapper(
+    cfg => { },
+    typeof(MappingProfile));
 
 // Add services to the container.
 
