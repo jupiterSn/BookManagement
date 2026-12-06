@@ -1,3 +1,4 @@
+using BookManagement.BLL.Services;
 using BookManagement.BLL.Mappings;
 using BookManagement.DAL.Repositories;
 using Microsoft.EntityFrameworkCore;
@@ -13,6 +14,8 @@ builder.Services.AddScoped<IBookRepository, BookRepository>();
 builder.Services.AddAutoMapper(
     cfg => { },
     typeof(MappingProfile));
+
+builder.Services.AddScoped<IBookService, BookService>();
 
 // Add services to the container.
 
